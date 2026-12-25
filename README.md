@@ -4,7 +4,7 @@
 School of Mathematical Sciences, Nankai University  
 Working manuscript · 25 December 2026 · 48 pages
 
-[Read the paper](Arc_Reversal_and_Two_Strict_Gaps.pdf) · [Download the PDF](https://github.com/Yinfei-Yan/arc-reversal-index-coding-paper/releases/download/v0.1.0/Arc_Reversal_and_Two_Strict_Gaps.pdf) · [Release v0.1.0](https://github.com/Yinfei-Yan/arc-reversal-index-coding-paper/releases/tag/v0.1.0)
+[Read the paper](Arc_Reversal_and_Two_Strict_Gaps.pdf) · [Download the PDF](https://github.com/Yinfei-Yan/arc-reversal-index-coding-paper/releases/download/v0.1.0/Arc_Reversal_and_Two_Strict_Gaps-citation-update.pdf) · [Release v0.1.0](https://github.com/Yinfei-Yan/arc-reversal-index-coding-paper/releases/tag/v0.1.0)
 
 ## Abstract
 
@@ -84,8 +84,10 @@ For $D=G_1,\mathcal H_1$, deleting any vertex $v$ gives $\beta(D-v)=\beta(D^{\ma
 
 ## PDF verification
 
-SHA-256 for the v0.1.0 manuscript
+The current PDF updates Section VI-C and reference [30] to cite Theorem 1 of [*Ingleton Violations in Translated Parallelograms and Weighted Sum–Difference Projections*](https://github.com/Yinfei-Yan/ingleton-weighted-projections-paper/releases/tag/v0.1.0). The original v0.1.0 PDF remains available on the release page.
 
-    a2af4385a72030497dc48fac56ca5f6fbb0e2263637c090aa7d6ade8f0c01992  Arc_Reversal_and_Two_Strict_Gaps.pdf
+SHA-256 of the current PDF
+
+    daf3de17cbe6b38c89793c3e9b1090bbcc61c1f319ef12e274432b4c0fe1166d  Arc_Reversal_and_Two_Strict_Gaps.pdf
 
 Copyright © 2026 Yinfei Yan. All rights reserved.
