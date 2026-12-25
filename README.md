@@ -32,8 +32,8 @@ Consequently $\gamma(G_1)>\gamma(G_1^{\mathsf T})=14/3$. At the same message len
 For every integer $m\geq 1$, the graph $D=\mathcal H_m$ is strongly connected and has $14m+7$ vertices. Write $b_m=6m+2$ and $L_m=3m+2$. Set $\kappa_1=12$ and $\kappa_m=8m+5$ for $m\geq2$. For every finite field $\mathbb F$,
 
 $$
-\operatorname{MAIS}(D)=\beta_{\mathrm{Sh}}(D)=b_m,\qquad
-\operatorname{mr}_{\mathbb F}(D)=b_m+1,
+\mathrm{MAIS}(D)=\beta_{\mathrm{Sh}}(D)=b_m,\qquad
+\mathrm{mr}_{\mathbb F}(D)=b_m+1,
 $$
 
 $$
@@ -46,14 +46,14 @@ $$
 \leq\frac{L_m\log(4/3)}{\log((4/3)(1+2^m+4^m))}<\frac{7}{10}.
 $$
 
-The linear optimum is attained, and every attaining block length is divisible by $L_m$. For every vertex $v$ and each $J\in\{D-v,D^{\mathsf T}-v\}$,
+The linear optimum is attained, and every attaining block length is divisible by $L_m$. For every vertex $v$ and each $`J\in\{D-v,D^{\mathsf T}-v\}`$,
 
 $$
-\operatorname{MAIS}(J)=\beta_{\mathrm{Sh}}(J)=\beta(J)
-=\beta_{\mathrm{lin}}^{\mathbb F}(J)=\operatorname{mr}_{\mathbb F}(J)=b_m.
+\mathrm{MAIS}(J)=\beta_{\mathrm{Sh}}(J)=\beta(J)
+=\beta_{\mathrm{lin}}^{\mathbb F}(J)=\mathrm{mr}_{\mathbb F}(J)=b_m.
 $$
 
-Here $\operatorname{MAIS}$ is the maximum size of an acyclic induced subgraph and $\operatorname{mr}_{\mathbb F}$ is scalar minrank. The scalar minrank formulas for the full graph and its single-vertex deletions also hold over infinite fields.
+Here $\mathrm{MAIS}$ is the maximum size of an acyclic induced subgraph and $\mathrm{mr}_{\mathbb F}$ is scalar minrank. The scalar minrank formulas for the full graph and its single-vertex deletions also hold over infinite fields.
 
 *Statement on page 3. Proof in Sections IV–VII and Appendices A–C.*
 
